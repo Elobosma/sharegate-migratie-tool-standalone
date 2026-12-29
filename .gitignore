@@ -1,0 +1,14 @@
+# Lokale inventarisaties, sessies en rapporten niet publiceren.
+output/
+data/
+reports/
+*.log
+*.xlsx
+*.csv
+*.json
+*.zip
+# Alleen vooraf gecontroleerde fictieve voorbeelden mogen worden toegevoegd.
+!examples/*.csv
+!examples/*.json
+# De oorspronkelijke standalone-distributie blijft versiebeheer gebruiken.
+!sharegate-migratie-tool-v1.22.3-standalone.zip
