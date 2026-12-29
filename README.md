@@ -120,3 +120,9 @@ De repository en downloads bevatten geen ingevoerde migratiegegevens. Bewaar ech
 ```
 
 De lokale regressietests gebruiken fictieve data voor formaatconversie, quoting, statusselectie, duplicaten, ontbrekende mappings en bron-/doeloverlap. De PowerShell-conversies zijn op een test-runtime gecontroleerd; de daadwerkelijke Windows-share, NTFS-ACL's, Purview-tenant en SPMT-migratie moeten in een eigen pilot worden gevalideerd. Begin met een kleine testshare en een aparte testbibliotheek.
+
+## Licentie
+
+Deze repository wordt beschikbaar gesteld onder de [MIT-licentie](LICENSE). Je mag de tool en PowerShell-scripts gebruiken, aanpassen en delen, ook commercieel, zolang je de auteursvermelding en licentietekst behoudt. De software wordt geleverd zonder garantie.
+
+Licenties en auteursvermeldingen van meegeleverde bibliotheken van derden blijven van toepassing.
